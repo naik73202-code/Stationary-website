@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>index.html</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      nav {
+        position: fixed;
+      }
+      /* card styling */
+
+      .product-img {
+        width: 100%;
+        height: auto;
+        max-height: 220px;
+        object-fit: cover;
+      }
+
+      /* Inner the card body text styling */
+
+      .card-text {
+        font-size: 14px;
+        line-height: 1.4;
+        text-align: justify;
+        margin-bottom: 10px;
+        /* max-height: 85px; */
+        overflow: hidden;
+      }
+
+      .card-body {
+        padding: 12px;
+      }
+
+      .card {
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- This is navbar section -->
+
+    <nav
+      style="background-color: rgb(120, 14, 219)"
+      class="navbar navbar-expand-lg fixed-top"
+      data-bs-theme="dark"
+      bg-body-tertiary
+    >
+      <div class="container-fluid">
+        <!-- navbar img -->
+        <img
+          height="60px"
+          width="60px"
+          class="rounded-5"
+          class="container-fluid"
+          src="./images/logo4.png"
+          alt=""
+        />
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link text-white"
+                aria-current="page"
+                href="index.html"
+                >Home</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="products.html">Products</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="brands.html">Brands</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="comparepage.html">Compare</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="contact.html">Cotact us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero-banner" class="container-fluid mt-5 py-2">
+      <h2 class="text-center text-white">Best Quality Stationery Items</h2>
+    </div>
+
+    <!-- chetgpt carousal -->
+
+    <!-- This is carousal section -->
+
+    <div class="container-fluid ms-0 h-auto pos carousel-wrap">
+      <div id="carouselExampleCaptions" class="carousel slide mt-5">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="./images/slideImg1.jpg"
+              class="d-block w-100 rounded-4"
+              style="height: 550px; object-fit: cover; object-position: center"
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="./images/slideImg2.jpg"
+              class="d-block w-100 rounded-4"
+              style="
+                height: 550px;
+                background-position: center;
+                background-repeat: no-repeat;
+                object-fit: cover;
+                object-position: center;
+              "
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              src="./images/slideImg3.jpg"
+              class="d-block w-100 rounded-4"
+              style="height: 550px; object-fit: cover; object-position: center"
+              alt="..."
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- this is card / featured section -->
+
+    <h2 class="text-black text-center mt-4">Our products</h2>
+
+<div class="container-fluid mt-4">
+  <div class="row gap-3 justify-content-around align-items-stretch">
+
+    <!-- Card 1 -->
+    <div data-aos="fade-up" class="card col-lg-3 col-md-4 col-sm-6 mb-3">
+      <img src="images/rollerballpen.jpg" alt="Stationery Image" />
+      <div class="card-body">
+        <h5 class="card-title">Rollerball pen</h5>
+        <p class="card-text">
+          Sleek and Elegent Black Design Black Ink Soft Grips Available
+          Glossy and matte finishes Nib Size: 0.5mm Comfortable Grip and
+          Balanced Weight.
+        </p>
+        <div class="fw-bold text-center mt-2" style="color: rgb(120, 14, 219);">
+          Price: Rs. 1200
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div data-aos="fade-up" class="card col-lg-3 col-md-4 col-sm-6 mb-3">
+      <img src="images/GelPen.webp" />
+      <div class="card-body">
+        <h5 class="card-title">Gell pen</h5>
+        <p class="card-text">
+          Plastic Bodybowknot design 0.5 mm Tip Black Ink Set of 6 pcs
+          Pack in a box Comfortable Grip and Balanced Weight.More write smoothly
+        </p>
+        <div class="fw-bold text-center mt-2" style="color: rgb(120, 14, 219);">
+          Price: Rs. 850
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div data-aos="fade-up" class="card col-lg-3 col-md-4 col-sm-6 mb-3">
+      <img src="images/RollerPen.webp" alt="Staper img" />
+      <div class="card-body">
+        <h5 class="card-title">Roller pen</h5>
+        <p class="card-text">
+          Nib Size : 0.5mm Size: Full length 138mm, Diameter 10.2 – 8.8mm
+          Weight 22.5g Material Plastic and Rubber Ink Color Blue, Black
+          Made in Japan.
+        </p>
+        <div class="fw-bold text-center mt-2" style="color: rgb(120, 14, 219);">
+          Price: Rs. 1500
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div data-aos="fade-up" class="card col-lg-3 col-md-4 col-sm-6 mb-3">
+      <img src="./images/nootbook1.jpg" />
+      <div class="card-body">
+        <h5 class="card-title">Notebook</h5>
+        <p class="card-text">
+          Full 2026 Yearly Overview Lined Pages High-Quality Smooth Paper
+          Hardcover Premium Design 100 gram paper Imitation leather Clean
+          and Modern English Layout.
+        </p>
+        <div class="fw-bold text-center mt-2" style="color: rgb(120, 14, 219);">
+          Price: Rs. 2200
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div data-aos="fade-up" class="card col-lg-3 col-md-4 col-sm-6 mb-3">
+      <img src="images/nootbook2.webp" alt="Notebook" />
+      <div class="card-body">
+        <h5 class="card-title">Notebook</h5>
+        <p class="card-text">
+          Full 2026 Yearly Overview Lined Pages High-Quality Smooth Paper
+          Hardcover Premium Design 100 gram paper Imitation leather Clean
+          and Modern English Layout.
+        </p>
+        <div class="fw-bold text-center mt-2" style="color: rgb(120, 14, 219);">
+          Price: Rs. 2000
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div data-aos="fade-up" class="card col-lg-3 col-md-4 col-sm-6 mb-3">
+      <img src="./images/noot book3.webp" alt="Notebook" />
+      <div class="card-body">
+        <h5 class="card-title">Notebook</h5>
+        <p class="card-text">
+          Full 2026 Yearly Overview Lined Pages High-Quality Smooth Paper
+          Hardcover Premium Design 100 gram paper Imitation leather Clean
+          and Modern English Layout.
+        </p>
+        <div class="fw-bold text-center mt-2" style="color: rgb(120, 14, 219);">
+          Price: Rs. 1800
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- View More Button (UNCHANGED) -->
+  <div class="w-100 d-flex justify-content-center mt-3">
+    <a href="./products.html"
+       class="btn"
+       style="background: rgb(120, 14, 219); color: white;">
+      View more
+    </a>
+  </div>
+</div>
+
+       <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>About Us</h3>
+          <p>This website provide you stationary products.</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Email: Naik37202@gmail.com</p>
+          <p>Phone: +92 3163792345</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Your Website. All rights reserved.</p>
+      </div>
+    </footer>
+
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

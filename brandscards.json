@@ -1,0 +1,59 @@
+[
+  {  "id" : "01" ,
+    "name": "Piano",
+    "logo": "/images/brandspianopen1.jpeg",
+    "description": "High quality pens and stationery products",
+    "branddocFile":"./pianolink.docx"
+  },
+  {
+    "name": "Piano Fineliner",
+    "logo": "/images/brandspianopen2.jpg",
+    "description": "Affordable and reliable writing tools",
+    "branddocFile":"./Dollarmarkerlink.docx"
+
+  },
+
+  {
+    "name": "Piano Classic Gell",
+    "logo": "images/brandspianopen4.jpg",
+    "description": "Smooth writing pens for daily use",
+    "branddocFile":"./DuxSharpenerlink.docx"
+
+  },
+
+   {
+    "name": "Staedtler",
+    "logo": "images/brandssharpner1.png",
+    "description": "Classic European stationery maker durable pencil.",
+    "branddocFile":"./staplerlink.docx"
+
+  },
+   {
+    "name": "Dux",
+    "logo": "images/brandsdux.webp",
+    "description": "Smooth writing pens for daily use",
+    "branddocFile":""
+  },
+   {
+    "name": "Dux",
+    "logo": "images/brandsstapler.png",
+    "description": "RELIABLE PLASTIC STAPLER – Crafted with a modern look",
+    "branddocFile":""
+  },
+
+  {
+    "name": "Staedtler",
+    "logo": "images/brandssharpner1.png",
+    "description": "Classic European stationery maker durable pencil.",
+    "branddocFile":""
+  },
+
+  {
+    "name": "Staedtler",
+    "logo": "images/brandssharpner1.png",
+    "description": "Classic European stationery maker durable pencil.",
+    "branddocFile":""
+  }
+  
+  
+]

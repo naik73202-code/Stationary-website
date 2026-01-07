@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brands</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+</head>
+  <body>
+    <h1 class="text-center">Brands View...</h1>
+
+    <nav
+      style="background-color: rgb(120, 14, 219)"
+      class="navbar navbar-expand-lg fixed-top"
+      data-bs-theme="dark"
+      bg-body-tertiary
+    >
+      <div class="container-fluid">
+        <!-- navbar img -->
+        <img
+          height="60px"
+          width="60px"
+          class="rounded-5"
+          class="container-fluid"
+          src="./images/logo4.png"
+          alt=""
+        />
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link text-white"
+                aria-current="page"
+                href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="brands.html">Brands</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="products.html">Products</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="comparepage.html">Compare</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-white" href="contact.html">Cotact us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- throught the json -->
+
+    <div class="container mt-5 pt-5">
+      <div class="row g-4" id="brandsContainer"></div>
+    </div>
+
+    <!-- footer eara -->
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>About Us</h3>
+          <p>This website provide you stationary products.</p>
+        </div>
+
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Email: Naik37202@gmail.com</p>
+          <p>Phone: +92 3163792345</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Your Website. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+  fetch("brandscards.json")
+    .then((response) => response.json())
+    .then((data) => {
+      const container = document.getElementById("brandsContainer");
+
+      data.forEach((brand) => {
+        console.log(brand.docFile);
+        
+        container.innerHTML += `
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card brand-card shadow-sm">
+              <img src="${brand.logo}" class="card-img-top" alt="${brand.name}">
+              <div class="card-body text-center">
+                <h5 class="card-title">${brand.name}</h5>
+                <p class="card-text">${brand.description}</p>
+              </div>
+              <a href="./${brand.branddocFile}" 
+                download="${brand.branddocFile}.docx"
+                class="btn btn-outline-primary btn-sm">
+                <i class="fa-solid fa-download"></i> Download
+              </a>             
+            </div>
+          </div>
+        `;
+      });
+    })
+    .catch((error) => console.error("Error loading brands:", error));
+</script>
+
+  </body>
+</html>

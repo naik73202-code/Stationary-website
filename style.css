@@ -1,0 +1,394 @@
+
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    }
+
+
+    nav{
+        position: fixed;
+    }
+
+        .navbar-toggler {
+      border-color: white;
+    }
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    nav a:hover{
+        background-color: black;
+        border-radius: 10px;
+        padding: 10px;
+        /* margin-top: 0%; */
+        color: white;
+        
+        
+    }
+
+/*  */
+
+
+    .hero-banner {
+      background-image: url("./images/bannerimg2.png");   
+      background-size: cover;                     
+      background-position: center;                
+      background-repeat: no-repeat;
+      padding: 80px 0;                              
+      margin-top: 90px
+      
+    }
+
+    .hero-banner h2{
+
+       transition: 0.3s ease;
+    }
+
+    .hero-banner h2:hover{
+
+      color: yellow;
+  transform: scale(1.05);
+  text-shadow: 0 0 10px rgba(255,255,255,0.8);
+    }
+
+    h2{
+        
+      transition: 0.3s ease;
+  
+    }
+
+    h2:hover{
+      color: yellow;
+      transform: scale(1.05);
+      text-shadow: 0 0 10px rgba(255,255,255,0.8);
+    }
+
+
+    /* carousal styleling through the css */
+
+
+    .carousel-wrap .carousel-item img {
+    transition: transform 0.4s ease, 
+    filter 0.4s ease;
+    }
+
+
+        /* Hover effect */
+      .carousel-wrap:hover .carousel-item img {
+      transform: scale(1.03);
+      filter: brightness(0.9);
+    }
+
+    .carousel-wrap:hover{
+
+          cursor: pointer;
+      transition: box-shadow 0.4s ease;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.25);}
+
+        
+
+/* home cards button color */
+
+
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    transition: 0.5s ease;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+    /* product search bar button styling */
+
+    .search-box {
+      width: 90%;
+      max-width: 600px;
+      width: 90%;
+      max-width: 600px;
+      margin: 50px auto;
+      display: flex;
+      gap: 10px;
+      display: flex;
+      gap: 10px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid rgb(120, 14, 219);
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: rgb(10, 215, 222);
+}
+
+.search-box button {
+  padding: 12px 20px;
+  background: rgb(120, 14, 219);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: rgb(10, 215, 222);
+}
+
+
+/* stationary products */
+
+      .card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+
+    .card:hover {
+    /* transform: translateY(-5px); */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transform: translateY(-8px);
+      }
+
+
+  .cards-container {
+  width: 90%;
+  max-width: 1200px;
+  display: grid;
+  gap: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+
+  grid-template-columns: repeat(2, 1fr);
+}
+
+
+
+.card:hover img {
+  transform: scale(1.07);
+}
+
+
+.card h3 {
+  margin-top: 10px;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+  margin: 10px 0;
+  text-align: justify;
+}
+
+.card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: rgb(120, 14, 219);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.card button:hover {
+  background-color: #6f00ff;
+  transform: scale(1.03);
+}
+
+.card button:hover {
+  background-color: #6f00ff;
+  transform: scale(1.03);
+}
+
+
+
+.card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+  120deg,
+  transparent,
+ rgba(255,255,255,0.4),
+ transparent
+  );
+  transform: skewX(-25deg);
+  transition: 0.5s;
+}
+
+.card:hover::after {
+  left: 130%;
+}
+
+/* Medium screens  3 cards */
+    @media (min-width: 768px) {
+    .cards-container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+    
+
+/* Large screens  4 cards */
+@media (min-width: 1024px) {
+  .cards-container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+    /* cardt search bar button responsivnes */
+
+    @media (max-width: 480px) {
+  .card button {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+
+    /* jason cards styling */
+
+   .brand-card {
+  background-color: transparent;
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  /* height: 400px; */
+}
+
+.brand-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.brand-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;         
+  margin: 0;
+  padding: 0; 
+}
+
+.brand-card .card-text {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Button styling */
+.brand-card .btn {
+  color: #6f2dbd;
+  border-color: #6f2dbd;
+}
+
+.brand-card .btn:hover {
+  background-color: #6f2dbd;
+  color: #ffffff;
+}
+
+#brandsContainer{
+  margin: 10px 20px;
+  
+}
+
+/* form styling */
+
+.contact-card {
+  background: #ffffff;
+}
+
+.submit-btn {
+  background-color: rgb(120, 14, 219);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.submit-btn:hover {
+  background-color: rgb(100, 10, 190);
+}
+
+.error-text {
+  color: red;
+  font-size: 13px;
+}
+
+.success-text {
+  color: green;
+  font-size: 14px;
+}
+
+.is-invalid {
+  border-color: red;
+}
+
+
+/* compare page styling */
+
+body {
+  padding-top: 90px;
+}
+
+table img {
+  max-height: 180px;
+  object-fit: contain;
+}
+
+select {
+  border-radius: 6px;
+}
+
+
+
+.footer {
+  background:rgb(120, 14, 219);
+  color: #ddd;
+  padding: 40px 0;
+  margin-top: 40px;
+  
+  
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solidrgb(120, 14, 219);
+  margin-top: 20px;
+}
+
